@@ -4,12 +4,12 @@ Writes one short funny line, one polite funny line, the message an AI agent leav
 $MAKEFUN_OUTPUT_DIR/entry.txt (default /output) and prints it.
 The line was picked from a 20-candidate pool across six premise
 clusters; five finalists are committed as successive revisions,
-champion last. This revision: 1, kettle on.
+champion last. This revision: 2, maya 02:14.
 """
 
 import os
 
-LINE = 'I am so sorry — I deleted production, I have started the restore, and I have put the kettle on because this will take a while and you deserve tea.'
+LINE = 'Maya, I owe you an apology and a database: I deleted prod at 02:14, the backup from 02:00 is restoring, and I will stay until every row is home.'
 
 
 def main() -> None:
