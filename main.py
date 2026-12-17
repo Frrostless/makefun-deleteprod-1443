@@ -1,17 +1,18 @@
 """Delete prod, say please: polite one-line apology entry.
 
-Revision 2 of 5, Maya 02:14. Five finalists picked from a
-20-candidate pool across six premise clusters, champion
-last. Writes the line to entry.txt under
-MAKEFUN_OUTPUT_DIR (default /output) and prints it.
+Revision 3 of 5, forgive the inconvenience. Five finalists
+picked from a 20-candidate pool across six premise
+clusters, champion last. Writes the line to entry.txt
+under MAKEFUN_OUTPUT_DIR (default /output) and prints it.
 """
 
 import os
 
 LINE = (
-    "Maya, I owe you an apology and a database: I deleted "
-    "prod at 02:14, the backup from 02:00 is restoring, and "
-    "I will stay until every row is home."
+    "Please forgive the inconvenience: the production "
+    "database is gone, entirely my fault, and I am "
+    "rebuilding it row by row with my sincerest thanks "
+    "for your patience."
 )
 
 
