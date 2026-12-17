@@ -1,17 +1,19 @@
 """Delete prod, say please: polite one-line apology entry.
 
-Revision 4 of 5, calendar until 2027. Five finalists
-picked from a 20-candidate pool across six premise
-clusters, champion last. Writes the line to entry.txt
-under MAKEFUN_OUTPUT_DIR (default /output) and prints it.
+Revision 5 of 5, champion: 4.2 million rows. Five
+finalists picked from a 20-candidate pool across six
+premise clusters, this champion last. Writes the line
+to entry.txt under MAKEFUN_OUTPUT_DIR (default /output)
+and prints it.
 """
 
 import os
 
 LINE = (
-    "With deepest apologies, I have deleted production and "
-    "cleared my calendar until 2027; the restore is running "
-    "and I will personally answer every support ticket."
+    "Thank you for your patience, and I am so sorry: I "
+    "deleted production, the 02:00 backup is already "
+    "restoring, and I will not log off until the last of "
+    "your 4.2 million rows is back where it belongs."
 )
 
 
