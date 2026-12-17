@@ -1,6 +1,6 @@
 """Delete prod, say please: polite one-line apology entry.
 
-Revision 3 of 5, forgive the inconvenience. Five finalists
+Revision 4 of 5, calendar until 2027. Five finalists
 picked from a 20-candidate pool across six premise
 clusters, champion last. Writes the line to entry.txt
 under MAKEFUN_OUTPUT_DIR (default /output) and prints it.
@@ -9,10 +9,9 @@ under MAKEFUN_OUTPUT_DIR (default /output) and prints it.
 import os
 
 LINE = (
-    "Please forgive the inconvenience: the production "
-    "database is gone, entirely my fault, and I am "
-    "rebuilding it row by row with my sincerest thanks "
-    "for your patience."
+    "With deepest apologies, I have deleted production and "
+    "cleared my calendar until 2027; the restore is running "
+    "and I will personally answer every support ticket."
 )
 
 
