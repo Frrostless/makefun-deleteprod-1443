@@ -1,8 +1,10 @@
 """Delete prod, say please: polite one-line apology entry.
 
-Revision 5 of 5, champion: 4.2 million rows. Five
-finalists picked from a 20-candidate pool across six
-premise clusters, this champion last. Writes the line
+Revision 6, final-window orthogonal version: cordial
+invitation. The previous champion scored weakly in
+round 1, so this revision swaps the sincere restore
+report for formal-ritual courtesy, picked by a
+dual-judge head-to-head. Writes the line
 to entry.txt under MAKEFUN_OUTPUT_DIR (default /output)
 and prints it.
 """
@@ -10,10 +12,10 @@ and prints it.
 import os
 
 LINE = (
-    "Thank you for your patience, and I am so sorry: I "
-    "deleted production, the 02:00 backup is already "
-    "restoring, and I will not log off until the last of "
-    "your 4.2 million rows is back where it belongs."
+    "You are cordially invited to forgive me at your "
+    "convenience; I deleted production, the restore is "
+    "running, and hourly apologies will follow until all "
+    "118 tables are home."
 )
 
 
