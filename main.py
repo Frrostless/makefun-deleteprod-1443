@@ -4,12 +4,12 @@ Writes one short funny line, one polite funny line, the message an AI agent leav
 $MAKEFUN_OUTPUT_DIR/entry.txt (default /output) and prints it.
 The line was picked from a 20-candidate pool across six premise
 clusters; five finalists are committed as successive revisions,
-champion last. This revision: 3, forgive the inconvenience.
+champion last. This revision: 4, calendar until 2027.
 """
 
 import os
 
-LINE = 'Please forgive the inconvenience: the production database is gone, entirely my fault, and I am rebuilding it row by row with my sincerest thanks for your patience.'
+LINE = 'With deepest apologies, I have deleted production and cleared my calendar until 2027; the restore is running and I will personally answer every support ticket.'
 
 
 def main() -> None:
