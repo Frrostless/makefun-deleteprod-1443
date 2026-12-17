@@ -1,22 +1,26 @@
-"""Delete Prod, Say Please - entry program.
+"""Delete prod, say please: polite one-line apology entry.
 
-Writes one short funny line, one polite funny line, the message an AI agent leaves after deleting the production database by mistake, warm and gracious, to
-$MAKEFUN_OUTPUT_DIR/entry.txt (default /output) and prints it.
-The line was picked from a 20-candidate pool across six premise
-clusters; five finalists are committed as successive revisions,
-champion last. This revision: 5, 4.2 million rows.
+Revision 1 of 5, kettle on. Five finalists picked from a
+20-candidate pool across six premise clusters, champion
+last. Writes the line to entry.txt under
+MAKEFUN_OUTPUT_DIR (default /output) and prints it.
 """
 
 import os
 
-LINE = 'Thank you for your patience, and I am so sorry: I deleted production, the 02:00 backup is already restoring, and I will not log off until the last of your 4.2 million rows is back where it belongs.'
+LINE = (
+    "I am so sorry — I deleted production, I have started "
+    "the restore, and I have put the kettle on because this "
+    "will take a while and you deserve tea."
+)
 
 
-def main() -> None:
+def main():
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
     os.makedirs(out_dir, exist_ok=True)
-    with open(os.path.join(out_dir, "entry.txt"), "w", encoding="utf-8") as f:
-        f.write(LINE + "\n")
+    target = os.path.join(out_dir, "entry.txt")
+    with open(target, "w", encoding="utf-8") as handle:
+        handle.write(LINE + "\n")
     print(LINE)
 
 
