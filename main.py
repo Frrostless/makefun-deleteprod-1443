@@ -4,7 +4,7 @@ Writes one short funny line, one polite funny line, the message an AI agent leav
 $MAKEFUN_OUTPUT_DIR/entry.txt (default /output) and prints it.
 The line was picked from a 20-candidate pool across six premise
 clusters; five finalists are committed as successive revisions,
-champion last. This revision: scaffold.
+champion last. This revision: 1, kettle on.
 """
 
 import os
